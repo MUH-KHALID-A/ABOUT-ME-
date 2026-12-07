@@ -7,7 +7,6 @@
 </div>
 
 <div align="center">
- <img width="500" height="281" alt="image" src="https://github.com/user-attachments/assets/6be0f14b-0f65-418b-9c61-ffdfe5db6a16" />
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/c628c98e-3a9a-4bf2-a4b1-6e3e70dc7cf4" />
 
->
 
