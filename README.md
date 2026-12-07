@@ -1,6 +1,7 @@
 <div align="center">
   <a href="https://www.instagram.com/lil_reoo?igsh=M4p1azBsMjliajN2NQ==">
-   <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/6e58fc4a-c5d3-4fc5-b844-f5753ced2689" />
+ <img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/1d61abfc-33fe-459e-9494-e1655825b833" />
+
 
   </a>
 </div>
