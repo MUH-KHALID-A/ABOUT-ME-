@@ -7,4 +7,4 @@
 </div>
 
 <div align="center">
-<img width="560" height="560" alt="image" src="https://github.com/user-attachments/assets/0a53ebbb-e6ac-4118-899c-4cf3aaa34fe6" />
+<img width="360" height="360" alt="image" src="https://github.com/user-attachments/assets/0a53ebbb-e6ac-4118-899c-4cf3aaa34fe6" />
