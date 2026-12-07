@@ -5,4 +5,5 @@
 </div>
 
 <div align="center">
-  <img width="619" height="323" alt="image" src="https://github.com/user-attachments/assets/a4e00678-b2fc-44f4-8e0d-01a442ad19f2" />
+ <img width="500" height="281" alt="image" src="https://github.com/user-attachments/assets/6be0f14b-0f65-418b-9c61-ffdfe5db6a16" />
+
