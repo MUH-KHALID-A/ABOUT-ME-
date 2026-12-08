@@ -7,5 +7,5 @@
 </div>
 
 <div align="center">
-<img width="498" height="280" alt="gif" src="https://github.com/user-attachments/assets/06583e1b-a43a-4dd0-94a5-0c91da22f779" />
+<gif width="498" height="280" alt="gif" src="https://github.com/user-attachments/assets/06583e1b-a43a-4dd0-94a5-0c91da22f779" />
 
